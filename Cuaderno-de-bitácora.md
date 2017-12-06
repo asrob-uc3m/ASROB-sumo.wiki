@@ -4,11 +4,13 @@
 ### 5 de Diciembre de 2017
 En la reunión de hoy se han realizado las siguientes tareas:
 
-Se finalizó la búsqueda de fuentes de información para los componentes.
+ -Se finalizó la búsqueda de fuentes de información para los componentes.
 
-Se determinó (debido a la falta de pines) que se emplearían 4 de los 8 sensores de que dispone el QTR.
+ -Se determinó (debido a la falta de pines) que se emplearían 4 de los 8 sensores de que dispone el QTR.
 
-Se inició el proceso de soldado de algunos de los componentes y se comprobó el correcto funcionamiento de los sensores SHARP y de los sensores QTR, montados provisionalmente en otra placa utilizando en el caso de este último una librería y código disponible en la página anteriormente documentada al respecto. 
+ -Se inició el proceso de soldado de algunos de los componentes y se comprobó el correcto funcionamiento de los sensores 
+  SHARP y de los sensores QTR, montados provisionalmente en otra placa utilizando en el caso de este último una librería y 
+  código disponible en la página anteriormente documentada al respecto. 
 
 
 ### 29 de Noviembre de 2017
