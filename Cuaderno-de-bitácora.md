@@ -17,8 +17,11 @@ En la reunión de hoy se han realizado las siguientes tareas:
 Se llevó a cabo la búsqueda y documentación de las distintas fuentes empleadas para la conexión y administración de los distintos componentes electrónicos de los que dispone el sumo para el diseño de las conexiones de estos a la placa y a la fuente de alimentaión. Entre otras:
 
 [Sensor QTR](http://aprendiendofacilelectronica.blogspot.com.es/2014/12/robot-velocista-de-competencia_3.html)
+
 [Sensor Sharp](http://learn.teslabem.com/como-armar-un-sumobot/4/)
+
 [Encoders](https://mcuoneclipse.com/2014/03/08/processing-the-pololu-motor-shaft-encoders/)
+
 [Puente H](http://learn.teslabem.com/como-armar-un-sumobot/5/)
 
 ### 21 de Noviembre de 2017
